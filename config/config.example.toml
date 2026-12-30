@@ -2,7 +2,7 @@
 [llm]
 api_type= 'azure'
 model = "gpt-5-2025-08-07"
-base_url = "https://fhgenie-api-ipa-genai4aas.openai.azure.com"
+base_url = ""
 api_key = ""
 api_version="2024-10-21"
 temperature = 1
@@ -11,7 +11,7 @@ max_completion_tokens = 4096
 [llm.gpt5]
 api_type= 'azure'
 model = "gpt-5-2025-08-07" #gpt-5-mini-2025-08-07, gpt-5-2025-08-07
-base_url = "https://fhgenie-api-ipa-genai4aas.openai.azure.com"
+base_url = ""
 api_key = ""
 api_version="2024-10-21"
 temperature = 1
